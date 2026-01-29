@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Order Success{% endblock %}
+
+{% block body %}
+    <div class="text-center mt-5">
+        <div class="mb-4">
+            <h1 class="display-4 text-success">Thank You! 🎉</h1>
+        </div>
+        
+        <h3>Your order has been placed successfully.</h3>
+        <p class="lead text-muted">We will contact you shortly about the delivery details.</p>
+        
+        <hr class="my-4">
+        
+        <a href="{{ path('app_home') }}" class="btn btn-primary btn-lg">Back to Shop</a>
+    </div>
+{% endblock %}
